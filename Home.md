@@ -1,6 +1,6 @@
 Welcome to the IntrinsicMotivation wiki!
 
-There are multiple
+There are multiple sources to understand intrinsic motivation.
 
 # 1 References
 - [Computational Theories of Curiosity-Driven Learning by Oudeyer (2018)](https://arxiv.org/pdf/1802.10546.pdf)
